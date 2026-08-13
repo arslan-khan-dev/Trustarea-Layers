@@ -1,8 +1,280 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trustera — Proof-based trust</title><link rel="stylesheet" href="/styles.css"></head><body><header><div class="brand">TRUSTERA</div><nav><a href="#how">How it works</a><a href="#passport">Passport</a><a href="#api">API</a><a href="#" id="dashboardLink">Dashboard</a></nav><button id="verifyBtn">Verify a profile</button><button id="createBtn" class="secondary-btn">Create your passport</button></header><main><section class="hero"><div><span class="eyebrow">PROOF, NOT PROMISES</span><h1>The trust layer for humans, businesses & AI agents.</h1><p>Trustera turns identity, professional claims, work history, references and agent permissions into evidence-backed, portable trust.</p><div class="actions"><button id="demoBtn">Explore demo passport</button><a class="secondary" href="#how">See how it works →</a></div></div><div class="score-card"><div class="mini">TRUSTERA SCORE</div><div class="score" id="heroScore">94</div><div class="low">● Low risk</div><div class="bars"><i style="width:98%">Identity</i><i style="width:94%">Work history</i><i style="width:91%">Evidence</i><i style="width:96%">References</i></div></div></section><section id="how" class="section"><div class="eyebrow">EVIDENCE GRAPH™</div><h2>Every important claim has a trail.</h2><div class="grid"><article><b>01 · Claim</b><p>“I worked at Company X.”</p></article><article><b>02 · Evidence</b><p>Domain, employment record and reference.</p></article><article><b>03 · Verification</b><p>Evidence is checked and time-stamped.</p></article><article><b>04 · Reputation</b><p>Structured facts produce explainable scores.</p></article></div></section><section id="passport" class="section dark"><div><div class="eyebrow">TRUST PASSPORT</div><h2>Prove it once. Carry your reputation everywhere.</h2><p>Share only the claims you choose. Viewers can inspect the evidence behind them.</p></div><div id="passportCard" class="passport"></div></section><section class="section"><div class="eyebrow">AI AGENTS</div><h2>Agents need identity, authority and accountability.</h2><div class="agent"><div><span class="pill">ACTIVE</span><h3>Trustera Purchasing Agent</h3><p>Owner: Demo Verified Business</p><p>Purpose: Procurement · Max transaction: $10,000</p></div><div class="agent-score">98<span> reputation</span></div></div></section><section id="api" class="section"><div class="eyebrow">DEVELOPER API</div><h2>Trust becomes infrastructure.</h2><pre>Authorization: Bearer YOUR_API_KEY
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Trustera — Proof-based trust</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">TRUSTERA</div>
+      <nav>
+        <a href="#how">How it works</a><a href="#passport">Passport</a
+        ><a href="#api">API</a><a href="#" id="dashboardLink">Dashboard</a>
+      </nav>
+      <button id="verifyBtn">Verify a profile</button
+      ><button id="createBtn" class="secondary-btn">
+        Create your passport
+      </button>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <span class="eyebrow">PROOF, NOT PROMISES</span>
+          <h1>The trust layer for humans, businesses & AI agents.</h1>
+          <p>
+            Trustera turns identity, professional claims, work history,
+            references and agent permissions into evidence-backed, portable
+            trust.
+          </p>
+          <div class="actions">
+            <button id="demoBtn">Explore demo passport</button
+            ><a class="secondary" href="#how">See how it works →</a>
+          </div>
+        </div>
+        <div class="score-card">
+          <div class="mini">TRUSTERA SCORE</div>
+          <div class="score" id="heroScore">94</div>
+          <div class="low">● Low risk</div>
+          <div class="bars">
+            <i style="width: 98%">Identity</i
+            ><i style="width: 94%">Work history</i
+            ><i style="width: 91%">Evidence</i
+            ><i style="width: 96%">References</i>
+          </div>
+        </div>
+      </section>
+      <section id="how" class="section">
+        <div class="eyebrow">EVIDENCE GRAPH™</div>
+        <h2>Every important claim has a trail.</h2>
+        <div class="grid">
+          <article>
+            <b>01 · Claim</b>
+            <p>“I worked at Company X.”</p>
+          </article>
+          <article>
+            <b>02 · Evidence</b>
+            <p>Domain, employment record and reference.</p>
+          </article>
+          <article>
+            <b>03 · Verification</b>
+            <p>Evidence is checked and time-stamped.</p>
+          </article>
+          <article>
+            <b>04 · Reputation</b>
+            <p>Structured facts produce explainable scores.</p>
+          </article>
+        </div>
+      </section>
+      <section id="passport" class="section dark">
+        <div>
+          <div class="eyebrow">TRUST PASSPORT</div>
+          <h2>Prove it once. Carry your reputation everywhere.</h2>
+          <p>
+            Share only the claims you choose. Viewers can inspect the evidence
+            behind them.
+          </p>
+        </div>
+        <div id="passportCard" class="passport"></div>
+      </section>
+      <section class="section">
+        <div class="eyebrow">AI AGENTS</div>
+        <h2>Agents need identity, authority and accountability.</h2>
+        <div class="agent">
+          <div>
+            <span class="pill">ACTIVE</span>
+            <h3>Trustera Purchasing Agent</h3>
+            <p>Owner: Demo Verified Business</p>
+            <p>Purpose: Procurement · Max transaction: $10,000</p>
+          </div>
+          <div class="agent-score">98<span> reputation</span></div>
+        </div>
+      </section>
+      <section id="api" class="section">
+        <div class="eyebrow">DEVELOPER API</div>
+        <h2>Trust becomes infrastructure.</h2>
+        <pre>
+Authorization: Bearer YOUR_API_KEY
 
 POST /api/verify
 {
   "username": "arslan"
 }
 
-→ evidence-backed verification result</pre></section></main><footer>© 2026 Trustera · Evidence-based trust infrastructure</footer><div id="verifyModal" class="modal-overlay hidden"><div class="modal"><div class="modal-head"><h3>Verify a profile</h3><button id="modalClose" class="icon-btn" aria-label="Close">✕</button></div><p class="modal-sub">Enter a Trustera username to pull its evidence-backed Trust Report. Try the demo identities below.</p><div class="search-row"><input id="verifyInput" placeholder="e.g. arslan" autocomplete="off"/><button id="verifyRun">Verify</button></div><div class="quick-picks"><button data-u="arslan">arslan · person</button><button data-u="demo-business">demo-business · business</button><button data-u="demo-agent">demo-agent · AI agent</button></div><div id="verifyResult" class="verify-result"></div></div></div><div id="createModal" class="modal-overlay hidden"><div class="modal wizard"><div class="modal-head"><h3>Create your Trust Passport</h3><button id="createModalClose" class="icon-btn" aria-label="Close">✕</button></div><p class="modal-sub">Each step below either performs a real, live check against an external source, or is honestly labeled as unverified/not-connected. Nothing here is filled-in demo data.</p><div class="wiz-step"><b>1 &middot; Register</b><div class="field-row"><input id="cpUsername" placeholder="username"/><input id="cpName" placeholder="full name"/></div><input id="cpHeadline" placeholder="headline (optional)"/><button id="cpRegisterBtn">Register</button><div id="cpRegisterResult" class="step-result"></div></div><div class="wiz-step" id="cpIdentityStep" style="display:none"><b>2 &middot; Verify identity (KYC)</b><p class="hint">Real government-ID identity verification requires a licensed KYC provider (e.g. Stripe Identity, Persona, Onfido). No provider is connected in this build, so this step honestly reports that instead of faking a result.</p><button id="cpIdentityBtn">Attempt identity verification</button><div id="cpIdentityResult" class="step-result"></div></div><div class="wiz-step" id="cpWorkStep" style="display:none"><b>3 &middot; Verify a professional profile</b><div class="source-tabs"><button class="source-tab active" data-src="github" type="button">GitHub &middot; live API check</button><button class="source-tab" data-src="linkedin" type="button">LinkedIn &middot; link only</button></div><div id="cpGithubPanel" class="source-panel"><p class="hint">Paste a GitHub username or profile URL. Trustera calls the live public GitHub API and reports exactly what it finds.</p><div class="field-row"><input id="cpGithub" placeholder="github username or https://github.com/username"/><button id="cpGithubBtn">Verify GitHub</button></div><div id="cpGithubResult" class="step-result"></div></div><div id="cpLinkedinPanel" class="source-panel" style="display:none"><p class="hint">LinkedIn blocks automated bots even on public profiles, so Trustera cannot query it like GitHub. Instead: open the profile yourself, look at it, then record what you saw &mdash; this works for any public link, right now.</p><div class="field-row"><input id="cpLinkedin" placeholder="https://www.linkedin.com/in/username"/><a id="cpLinkedinOpenBtn" href="#" target="_blank" rel="noopener" class="li-open-btn">Open profile &#8599;</a></div><div class="verdict-row"><button id="cpLinkedinGoodBtn" class="verdict-btn verdict-good">&#10003; Looks legitimate</button><button id="cpLinkedinBadBtn" class="verdict-btn verdict-bad">&#10007; Looks suspicious/fake</button></div><div id="cpLinkedinResult" class="step-result"></div><hr/><p class="hint">Optional automated check (often blocked by LinkedIn, HTTP 999): <button id="cpLinkedinBtn" class="link-btn" type="button">try live check anyway</button></p><p class="hint">Or, for a fully verified claim, the profile owner can <a id="cpLinkedinOAuthBtn" href="#">sign in with LinkedIn</a> (real OAuth, requires their consent).</p><div id="cpLinkedinOAuthResult" class="step-result"></div></div></div><div class="wiz-step" id="cpDomainStep" style="display:none"><b>4 &middot; Verify domain ownership (DNS TXT record)</b><p class="hint">Enter a domain you actually control. Trustera checks the real public DNS for a TXT record you add &mdash; this proves ownership, it does not check identity.</p><div class="field-row"><input id="cpDomain" placeholder="yourdomain.com"/><button id="cpDomainStartBtn">Start domain check</button></div><div id="cpDomainInstructions" class="step-result"></div></div><div class="wiz-step" id="cpFinalStep" style="display:none"><button id="cpViewBtn">View my live Trust Report</button></div></div></div><div id="dashboardModal" class="modal-overlay hidden"><div class="modal wizard"><div class="modal-head"><h3>Trustera Dashboard</h3><button id="dashboardClose" class="icon-btn" aria-label="Close">✕</button></div><p class="modal-sub">Live counts pulled from GET /api/dashboard, plus the most recent verification reports generated by GET /api/report/:username (each call is saved to the append-only reports log).</p><div id="dashboardStats" class="dash-stats"></div><h4 class="dash-subhead">Recent verification reports</h4><div id="dashboardReports" class="dash-reports"></div></div></div><script src="/app.js"></script></body></html>
+→ evidence-backed verification result</pre
+        >
+      </section>
+    </main>
+    <footer>© 2026 Trustera · Evidence-based trust infrastructure</footer>
+    <div id="verifyModal" class="modal-overlay hidden">
+      <div class="modal">
+        <div class="modal-head">
+          <h3>Verify a profile</h3>
+          <button id="modalClose" class="icon-btn" aria-label="Close">✕</button>
+        </div>
+        <p class="modal-sub">
+          Enter a Trustera username to pull its evidence-backed Trust Report.
+          Try the demo identities below.
+        </p>
+        <div class="search-row">
+          <input
+            id="verifyInput"
+            placeholder="e.g. arslan"
+            autocomplete="off"
+          /><button id="verifyRun">Verify</button>
+        </div>
+        <div class="quick-picks">
+          <button data-u="arslan">arslan · person</button
+          ><button data-u="demo-business">demo-business · business</button
+          ><button data-u="demo-agent">demo-agent · AI agent</button>
+        </div>
+        <div id="verifyResult" class="verify-result"></div>
+      </div>
+    </div>
+    <div id="createModal" class="modal-overlay hidden">
+      <div class="modal wizard">
+        <div class="modal-head">
+          <h3>Create your Trust Passport</h3>
+          <button id="createModalClose" class="icon-btn" aria-label="Close">
+            ✕
+          </button>
+        </div>
+        <p class="modal-sub">
+          Each step below either performs a real, live check against an external
+          source, or is honestly labeled as unverified/not-connected. Nothing
+          here is filled-in demo data.
+        </p>
+        <div class="wiz-step">
+          <b>1 &middot; Register</b>
+          <div class="field-row">
+            <input id="cpUsername" placeholder="username" /><input
+              id="cpName"
+              placeholder="full name"
+            />
+          </div>
+          <input id="cpHeadline" placeholder="headline (optional)" /><button
+            id="cpRegisterBtn"
+          >
+            Register
+          </button>
+          <div id="cpRegisterResult" class="step-result"></div>
+        </div>
+        <div class="wiz-step" id="cpIdentityStep" style="display: none">
+          <b>2 &middot; Verify identity (KYC)</b>
+          <p class="hint">
+            Real government-ID identity verification requires a licensed KYC
+            provider (e.g. Stripe Identity, Persona, Onfido). No provider is
+            connected in this build, so this step honestly reports that instead
+            of faking a result.
+          </p>
+          <button id="cpIdentityBtn">Attempt identity verification</button>
+          <div id="cpIdentityResult" class="step-result"></div>
+        </div>
+        <div class="wiz-step" id="cpWorkStep" style="display: none">
+          <b>3 &middot; Verify a professional profile</b>
+          <div class="source-tabs">
+            <button class="source-tab active" data-src="github" type="button">
+              GitHub &middot; live API check</button
+            ><button class="source-tab" data-src="linkedin" type="button">
+              LinkedIn &middot; link only
+            </button>
+          </div>
+          <div id="cpGithubPanel" class="source-panel">
+            <p class="hint">
+              Paste a GitHub username or profile URL. Trustera calls the live
+              public GitHub API and reports exactly what it finds.
+            </p>
+            <div class="field-row">
+              <input
+                id="cpGithub"
+                placeholder="github username or https://github.com/username"
+              /><button id="cpGithubBtn">Verify GitHub</button>
+            </div>
+            <div id="cpGithubResult" class="step-result"></div>
+          </div>
+          <div id="cpLinkedinPanel" class="source-panel" style="display: none">
+            <p class="hint">
+              LinkedIn blocks automated bots even on public profiles, so
+              Trustera cannot query it like GitHub. Instead: open the profile
+              yourself, look at it, then record what you saw &mdash; this works
+              for any public link, right now.
+            </p>
+            <div class="field-row">
+              <input
+                id="cpLinkedin"
+                placeholder="https://www.linkedin.com/in/username"
+              /><a
+                id="cpLinkedinOpenBtn"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                class="li-open-btn"
+                >Open profile &#8599;</a
+              >
+            </div>
+            <div class="verdict-row">
+              <button id="cpLinkedinGoodBtn" class="verdict-btn verdict-good">
+                &#10003; Looks legitimate</button
+              ><button id="cpLinkedinBadBtn" class="verdict-btn verdict-bad">
+                &#10007; Looks suspicious/fake
+              </button>
+            </div>
+            <div id="cpLinkedinResult" class="step-result"></div>
+            <hr />
+            <p class="hint">
+              Optional automated check (often blocked by LinkedIn, HTTP 999):
+              <button id="cpLinkedinBtn" class="link-btn" type="button">
+                try live check anyway
+              </button>
+            </p>
+            <p class="hint">
+              Or, for a fully verified claim, the profile owner can
+              <a id="cpLinkedinOAuthBtn" href="#">sign in with LinkedIn</a>
+              (real OAuth, requires their consent).
+            </p>
+            <div id="cpLinkedinOAuthResult" class="step-result"></div>
+          </div>
+        </div>
+        <div class="wiz-step" id="cpDomainStep" style="display: none">
+          <b>4 &middot; Verify domain ownership (DNS TXT record)</b>
+          <p class="hint">
+            Enter a domain you actually control. Trustera checks the real public
+            DNS for a TXT record you add &mdash; this proves ownership, it does
+            not check identity.
+          </p>
+          <div class="field-row">
+            <input id="cpDomain" placeholder="yourdomain.com" /><button
+              id="cpDomainStartBtn"
+            >
+              Start domain check
+            </button>
+          </div>
+          <div id="cpDomainInstructions" class="step-result"></div>
+        </div>
+        <div class="wiz-step" id="cpFinalStep" style="display: none">
+          <button id="cpViewBtn">View my live Trust Report</button>
+        </div>
+      </div>
+    </div>
+    <div id="dashboardModal" class="modal-overlay hidden">
+      <div class="modal wizard">
+        <div class="modal-head">
+          <h3>Trustera Dashboard</h3>
+          <button id="dashboardClose" class="icon-btn" aria-label="Close">
+            ✕
+          </button>
+        </div>
+        <p class="modal-sub">
+          Live counts pulled from GET /api/dashboard, plus the most recent
+          verification reports generated by GET /api/report/:username (each call
+          is saved to the append-only reports log).
+        </p>
+        <div id="dashboardStats" class="dash-stats"></div>
+        <h4 class="dash-subhead">Recent verification reports</h4>
+        <div id="dashboardReports" class="dash-reports"></div>
+      </div>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
