@@ -3,12 +3,12 @@
 Trustera is a production-oriented MVP for portable, evidence-backed reputation across people, businesses, transactions and AI agents.
 
 ## Included
-- Public Trust Passport profiles
+- Public Trust Profiles
 - Evidence Graph and claim lifecycle: verified / partially_verified / unverified / contradicted / revoked
 - Deterministic Trust Score engine (identity, professional history, work verification, transaction history, references, consistency, risk)
 - Verification reports with evidence trails
 - Business/vendor/candidate verification foundations
-- AI Agent Passport: owner, purpose, capabilities, permissions, spending limit, runtime/model, reputation, revocation
+- AI Agent Profile: owner, purpose, capabilities, permissions, spending limit, runtime/model, reputation, revocation
 - Immutable-style append-only audit/event ledger with hashes and chain integrity
 - API key authentication and API endpoints for person/business/agent verification
 - Billing plan catalog and usage metering hooks

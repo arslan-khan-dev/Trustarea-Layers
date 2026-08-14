@@ -26,7 +26,7 @@ const initial = {
       name: "Free",
       monthly: 0,
       features: [
-        "Basic Trust Passport",
+        "Basic Trust Profile",
         "Basic verification",
         "Public profile",
         "QR/share link",

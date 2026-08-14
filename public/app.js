@@ -63,7 +63,7 @@ async function runVerification(username) {
     return;
   }
   if (/^https?:\/\//i.test(username)) {
-    resultBox.innerHTML = `<div class="not-found"><b>That looks like a link, not a Trustera username</b><p>This box looks up a Trustera profile by its short username (e.g. "arslan"), not an external GitHub/LinkedIn URL directly. Register a Trustera passport first, then add that GitHub or LinkedIn link as a claim on it.</p><button class="cp-open-btn" data-prefill="">Create a Trust Passport</button></div>`;
+    resultBox.innerHTML = `<div class="not-found"><b>That looks like a link, not a Trustera username</b><p>This box looks up a Trustera profile by its short username (e.g. "arslan"), not an external GitHub/LinkedIn URL directly. Register a Trustera profile first, then add that GitHub or LinkedIn link as a claim on it.</p><button class="cp-open-btn" data-prefill="">Create a Trust Profile</button></div>`;
     return;
   }
   resultBox.innerHTML = '<p class="hint">Checking evidence…</p>';
@@ -71,7 +71,7 @@ async function runVerification(username) {
   try {
     const r = await fetch("/api/report/" + encodeURIComponent(username));
     if (r.status === 404) {
-      resultBox.innerHTML = `<div class="not-found"><b>No Trustera record for "${username}"</b><p>This identity has no claims or evidence on file yet.</p><button class="cp-open-btn" data-prefill="${username}">Create a Trust Passport for "${username}"</button></div>`;
+      resultBox.innerHTML = `<div class="not-found"><b>No Trustera record for "${username}"</b><p>This identity has no claims or evidence on file yet.</p><button class="cp-open-btn" data-prefill="${username}">Create a Trust Profile for "${username}"</button></div>`;
       return;
     }
     report = await r.json();
@@ -124,7 +124,7 @@ resultBox.addEventListener("click", (e) => {
   }
 });
 
-// --- Create Trust Passport wizard: registration + live GitHub API check + live DNS TXT domain challenge ---
+// --- Create Trust Profile wizard: registration + live GitHub API check + live DNS TXT domain challenge ---
 const createModal = document.getElementById("createModal");
 const cpState = { userId: null, username: null, domainClaimId: null };
 function openCreateModal(prefill) {
@@ -207,7 +207,7 @@ document.getElementById("cpRegisterBtn").onclick = async () => {
     }
     cpState.userId = existing.id;
     cpState.username = existing.username;
-    box.innerHTML = `<p class="hint">Found existing passport for @${existing.username}. Continuing — you can re-run any check below and it will update live.</p>`;
+    box.innerHTML = `<p class="hint">Found existing profile for @${existing.username}. Continuing — you can re-run any check below and it will update live.</p>`;
     unlockWizardSteps();
     return;
   }
